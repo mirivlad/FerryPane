@@ -125,3 +125,9 @@ The CI also creates `.deb` with `tool/build_deb.sh` and a per-user NSIS Windows 
 FerryPane is licensed under the **GNU General Public License v3.0**, see [LICENSE](LICENSE). A possible future WAN relay/hub is a separate undecided service, with no assumed license or business model.
 
 Bug reports with OS/build number, both app versions, network conditions (including VPN) and reproduction steps are welcome.
+
+## Поддержать разработчика / Support development
+
+Если проект оказался полезен, вы можете добровольно поддержать его развитие. / If this project is useful to you, you can voluntarily support its development.
+
+[![Угостить разработчика кофе / Buy me a coffee](https://img.shields.io/badge/Support-Buy%20me%20a%20coffee-7055a5?style=flat-square&logo=buymeacoffee&logoColor=white)](https://mirv.top/support/)
