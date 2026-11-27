@@ -1,5 +1,7 @@
 # FerryPane
 
+[![Угостить разработчика кофе / Buy me a coffee](https://img.shields.io/badge/Support-Buy%20me%20a%20coffee-7055a5?style=flat-square&logo=buymeacoffee&logoColor=white)](https://mirv.top/support/)
+
 **Open-source, local-first file manager for Windows, Linux and Android.**
 
 FerryPane connects two devices on a local network and lets you browse, select and copy files between them through a two-panel file manager. No account, public server, cloud upload or USB cable is required. PC ↔ Android, PC ↔ PC and Android ↔ Android all use the same application and encrypted transfer protocol.
@@ -130,4 +132,4 @@ Bug reports with OS/build number, both app versions, network conditions (includi
 
 Если проект оказался полезен, вы можете добровольно поддержать его развитие. / If this project is useful to you, you can voluntarily support its development.
 
-[![Угостить разработчика кофе / Buy me a coffee](https://img.shields.io/badge/Support-Buy%20me%20a%20coffee-7055a5?style=flat-square&logo=buymeacoffee&logoColor=white)](https://mirv.top/support/)
+[Страница поддержки / Support page](https://mirv.top/support/)
